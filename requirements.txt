@@ -2,8 +2,6 @@
 #    uv pip compile pyproject.toml -o requirements.txt
 click==8.2.1
     # via zensical
-deepmerge==3.0.1
-    # via zensical
 jinja2==3.1.6
     # via zensical
 markdown==3.9
@@ -24,5 +22,7 @@ pyyaml==6.0.2
     #   zensical
 tomli==2.5.0
     # via zensical
-zensical==0.0.69
+zensical==0.1.7
     # via mkdocs-blog-offline-main (pyproject.toml)
+zensical-ui==0.0.46
+    # via zensical
