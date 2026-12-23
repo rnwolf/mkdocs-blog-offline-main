@@ -169,13 +169,20 @@ For example:
 
 And this is what is produced:
 
-List: This is a list caption {#my-list style="display: block; margin-left: 0; margin-right: auto;"}
+<!--
+The caption plugin is an MkDocs plugin, which Zensical does not run, so the
+output it used to generate is reproduced here in HTML.
+-->
+<figure id="my-list" markdown style="display: block; margin-left: 0; margin-right: auto;">
+<figcaption>List 1: This is a list caption</figcaption>
 
   * item one
   * item two
   * item three
 
-See [](#my-list) for more details.
+</figure>
+
+See [List 1](#my-list) for more details.
 
 
 #### Figure Sizing
